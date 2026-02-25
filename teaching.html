@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ensino - Grupo de Inteligência Artificial - UFRGS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <input type="checkbox" id="lang-switch">
+
+  <header>
+    <div class="container header-content">
+      <a href="index.html" class="logo">
+        <div class="logo-gia">G<div class="char-i">
+            <div class="dot"></div>
+            <div class="stem"></div>
+          </div>A</div>
+        <div class="logo-sub">UFRGS</div>
+      </a>
+      <nav>
+        <ul>
+          <li>
+            <a href="index.html#about">
+              <span class="lang-pt">Sobre</span>
+              <span class="lang-en">About</span>
+            </a>
+          </li>
+          <li>
+            <a href="index.html#research">
+              <span class="lang-pt">Pesquisa</span>
+              <span class="lang-en">Research</span>
+            </a>
+          </li>
+          <li>
+            <a href="index.html#team">
+              <span class="lang-pt">Equipe</span>
+              <span class="lang-en">Team</span>
+            </a>
+          </li>
+          <li>
+            <a href="projects.html">
+              <span class="lang-pt">Projetos</span>
+              <span class="lang-en">Projects</span>
+            </a>
+          </li>
+          <li>
+            <a href="index.html#publications">
+              <span class="lang-pt">Publicações</span>
+              <span class="lang-en">Publications</span>
+            </a>
+          </li>
+          <li>
+            <a href="news.html">
+              <span class="lang-pt">Notícias</span>
+              <span class="lang-en">News</span>
+            </a>
+          </li>
+          <li>
+            <a href="teaching.html" class="nav-active">
+              <span class="lang-pt">Ensino</span>
+              <span class="lang-en">Teaching</span>
+            </a>
+          </li>
+          <li>
+            <a href="gallery.html">
+              <span class="lang-pt">Galeria</span>
+              <span class="lang-en">Gallery</span>
+            </a>
+          </li>
+
+          <li>
+            <label for="lang-switch" class="lang-toggle">
+              <span class="pt-label">PT</span> | <span class="en-label">EN</span>
+            </label>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="page-root">
+    <section class="page-hero">
+      <div class="container">
+        <div class="lang-pt">
+          <h1>Ensino</h1>
+          <p>Formação de excelência no Instituto de Informática, com disciplinas e oportunidades em Inteligência
+            Artificial.</p>
+        </div>
+        <div class="lang-en">
+          <h1>Teaching</h1>
+          <p>Top-quality education at the Institute of Informatics, with courses and opportunities in Artificial
+            Intelligence.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="lang-pt">
+          <p class="section-intro">
+            O Instituto de Informática da UFRGS é reconhecido pela excelência. Confira abaixo as disciplinas
+            regularmente ofertadas pelos professores do grupo.
+          </p>
+        </div>
+        <div class="lang-en">
+          <p class="section-intro">
+            The Institute of Informatics is recognized for excellence. See below the courses regularly offered by our
+            group's faculty.
+          </p>
+        </div>
+
+        <div id="courses-grid" class="courses-grid">
+          <!-- Populated by teaching.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <div class="footer-info">
+        <h4>Grupo de Inteligência Artificial - UFRGS</h4>
+        <p>Av. Bento Gonçalves, 9500<br>Porto Alegre, RS, Brasil</p>
+        <p>informat@inf.ufrgs.br</p>
+      </div>
+      <div class="footer-copy">
+        <p>&copy; <span id="year">2025</span> Instituto de Informática UFRGS.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="base.js"></script>
+  <script src="teaching.js"></script>
+</body>
+
+</html>

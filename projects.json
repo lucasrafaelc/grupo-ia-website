@@ -1,0 +1,58 @@
+[
+  {
+    "name": "RAG com documentos sigilosos",
+    "name_pt": "RAG com documentos sigilosos",
+    "name_en": "RAG with Classified Documents",
+    "coordinator": "Viviane Pereira Moreira",
+    "team": [
+      "Luciana Regina Bencke",
+      "Dennis Giovani Balreira",
+      "Aluno(a) X"
+    ],
+    "description_pt": "Pesquisa e desenvolvimento de pipelines RAG para documentos sigilosos",
+    "description_en": "Research and development of RAG pipelines for classified documents.",
+    "start_date": "2025-03-01",
+    "keywords": [
+      "RAG",
+      "NLP",
+      "LLMs"
+    ]
+  },
+  {
+    "name": "Planejamento Multiagente para Robótica",
+    "name_pt": "Planejamento Multiagente para Robótica",
+    "name_en": "Multi-agent Planning for Robotics",
+    "coordinator": "André Grahl Pereira",
+    "team": [
+      "Lucas Nunes Alegre",
+      "Aluno(a) Y"
+    ],
+    "description_pt": "Algoritmos de busca heurística e coordenação multiagente para navegação e tomada de decisão em robôs autônomos.",
+    "description_en": "Heuristic search algorithms and multi-agent coordination for navigation and decision-making in autonomous robots.",
+    "start_date": "2024-09-15",
+    "keywords": [
+      "Planning",
+      "Multi-agent",
+      "Robotics",
+      "Heuristic Search"
+    ]
+  },
+  {
+    "name": "Neuro-symbolic Learning para Conhecimento Estruturado",
+    "name_pt": "Neuro-symbolic Learning para Conhecimento Estruturado",
+    "name_en": "Neuro-symbolic Learning for Structured Knowledge",
+    "coordinator": "Joel Luis Carbonera",
+    "team": [
+      "Anderson Rocha Tavares",
+      "Bruno Iochins Grisci"
+    ],
+    "description_pt": "Integração de redes neurais com representação simbólica para melhorar raciocínio e explicabilidade em domínios complexos.",
+    "description_en": "Integration of neural networks with symbolic representations to improve reasoning and explainability in complex domains.",
+    "start_date": "2025-01-10",
+    "keywords": [
+      "Neuro-symbolic AI",
+      "Knowledge Representation",
+      "Deep Learning"
+    ]
+  }
+]

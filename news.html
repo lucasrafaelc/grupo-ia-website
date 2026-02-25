@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notícias - Grupo de Inteligência Artificial - UFRGS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <input type="checkbox" id="lang-switch">
+
+  <header>
+    <div class="container header-content">
+      <a href="index.html" class="logo">
+        <div class="logo-gia">G<div class="char-i">
+            <div class="dot"></div>
+            <div class="stem"></div>
+          </div>A</div>
+        <div class="logo-sub">UFRGS</div>
+      </a>
+      <nav>
+        <ul>
+          <li>
+            <a href="index.html#about">
+              <span class="lang-pt">Sobre</span>
+              <span class="lang-en">About</span>
+            </a>
+          </li>
+          <li>
+            <a href="index.html#research">
+              <span class="lang-pt">Pesquisa</span>
+              <span class="lang-en">Research</span>
+            </a>
+          </li>
+          <li>
+            <a href="index.html#team">
+              <span class="lang-pt">Equipe</span>
+              <span class="lang-en">Team</span>
+            </a>
+          </li>
+          <li>
+            <a href="projects.html">
+              <span class="lang-pt">Projetos</span>
+              <span class="lang-en">Projects</span>
+            </a>
+          </li>
+          <li>
+            <a href="index.html#publications">
+              <span class="lang-pt">Publicações</span>
+              <span class="lang-en">Publications</span>
+            </a>
+          </li>
+          <li>
+            <a href="news.html" class="nav-active">
+              <span class="lang-pt">Notícias</span>
+              <span class="lang-en">News</span>
+            </a>
+          </li>
+          <li>
+            <a href="teaching.html">
+              <span class="lang-pt">Ensino</span>
+              <span class="lang-en">Teaching</span>
+            </a>
+          </li>
+          <li>
+            <a href="gallery.html">
+              <span class="lang-pt">Galeria</span>
+              <span class="lang-en">Gallery</span>
+            </a>
+          </li>
+
+          <li>
+            <label for="lang-switch" class="lang-toggle">
+              <span class="pt-label">PT</span> | <span class="en-label">EN</span>
+            </label>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="page-root">
+    <section class="page-hero">
+      <div class="container">
+        <div class="lang-pt">
+          <h1>Notícias</h1>
+          <p>Atualizações e comunicados do grupo. Use o menu lateral para acesso rápido.</p>
+        </div>
+        <div class="lang-en">
+          <h1>News</h1>
+          <p>Updates and announcements from the group. Use the sidebar for quick access.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container news-layout">
+        <aside class="news-sidebar" aria-label="Acesso rápido">
+          <h3 class="news-sidebar-title">
+            <span class="lang-pt">Acesso rápido</span>
+            <span class="lang-en">Quick access</span>
+          </h3>
+          <div class="news-sidebar-links">
+            <a href="#n-20260112">2026-01-12 — <span class="lang-pt">Novo projeto aprovado em parceria com escola
+                pública</span><span class="lang-en">New project approved in partnership with a public
+                school</span></a><a href="#n-20251203">2025-12-03 — <span class="lang-pt">Seminário interno sobre
+                agentes com uso de ferramentas</span><span class="lang-en">Internal seminar on tool-using
+                agents</span></a><a href="#n-20251118">2025-11-18 — <span class="lang-pt">Publicação aceita em congresso
+                internacional</span><span class="lang-en">Paper accepted at an international conference</span></a><a
+              href="#n-20251005">2025-10-05 — <span class="lang-pt">Workshop de Robótica: inscrição aberta</span><span
+                class="lang-en">Robotics workshop: registration open</span></a><a href="#n-20250922">2025-09-22 — <span
+                class="lang-pt">Nova disciplina optativa: Modelos de Linguagem</span><span class="lang-en">New elective:
+                Language Models</span></a><a href="#n-20250814">2025-08-14 — <span class="lang-pt">Lançamento do
+                repositório de benchmarks do grupo</span><span class="lang-en">Release of the group's benchmark
+                repository</span></a><a href="#n-20250630">2025-06-30 — <span class="lang-pt">Defesas de mestrado
+                concluídas</span><span class="lang-en">Master's defenses completed</span></a><a
+              href="#n-20250511">2025-05-11 — <span class="lang-pt">Chamada para IC: bolsas e temas</span><span
+                class="lang-en">Undergrad research call: scholarships and topics</span></a><a
+              href="#n-20250328">2025-03-28 — <span class="lang-pt">Palestra convidada sobre neuro-simbólico</span><span
+                class="lang-en">Guest talk on neuro-symbolic AI</span></a><a href="#n-20250207">2025-02-07 — <span
+                class="lang-pt">Atualização do site do grupo</span><span class="lang-en">Group website update</span></a>
+          </div>
+        </aside>
+
+        <div class="news-content">
+
+          <article id="n-20260112" class="news-item type-project">
+            <div class="news-date">2026-01-12 <span class="news-tag">Projeto</span></div>
+            <h3>
+              <span class="lang-pt">Novo projeto aprovado em parceria com escola pública</span>
+              <span class="lang-en">New project approved in partnership with a public school</span>
+            </h3>
+            <p class="lang-pt">O grupo iniciou um projeto piloto para análise de engajamento em AVAs, com foco em
+              alertas pedagógicos e transparência de métricas.</p>
+            <p class="lang-en">The group started a pilot project to analyze engagement in LMS platforms, focusing on
+              pedagogical alerts and transparent metrics.</p>
+          </article>
+          <article id="n-20251203" class="news-item type-event">
+            <div class="news-date">2025-12-03 <span class="news-tag">Evento</span></div>
+            <h3>
+              <span class="lang-pt">Seminário interno sobre agentes com uso de ferramentas</span>
+              <span class="lang-en">Internal seminar on tool-using agents</span>
+            </h3>
+            <p class="lang-pt">Realizamos um seminário com demonstrações de Text2SQL, geração de código e avaliação com
+              métricas rastreáveis.</p>
+            <p class="lang-en">We hosted a seminar with demos of Text2SQL, code generation, and traceable evaluation
+              metrics.</p>
+          </article>
+          <article id="n-20251118" class="news-item type-paper">
+            <div class="news-date">2025-11-18 <span class="news-tag">Publicação</span></div>
+            <h3>
+              <span class="lang-pt">Publicação aceita em congresso internacional</span>
+              <span class="lang-en">Paper accepted at an international conference</span>
+            </h3>
+            <p class="lang-pt">Trabalho do grupo foi aceito em um congresso de IA, abordando RAG em português e
+              avaliação automatizada.</p>
+            <p class="lang-en">The group's paper was accepted at an AI conference, addressing Portuguese RAG and
+              automated evaluation.</p>
+          </article>
+          <article id="n-20251005" class="news-item type-event">
+            <div class="news-date">2025-10-05 <span class="news-tag">Workshop</span></div>
+            <h3>
+              <span class="lang-pt">Workshop de Robótica: inscrição aberta</span>
+              <span class="lang-en">Robotics workshop: registration open</span>
+            </h3>
+            <p class="lang-pt">Atividades práticas com robôs móveis, planejamento e simulação. Vagas limitadas.</p>
+            <p class="lang-en">Hands-on activities with mobile robots, planning, and simulation. Limited seats.</p>
+          </article>
+          <article id="n-20250922" class="news-item type-general">
+            <div class="news-date">2025-09-22 <span class="news-tag">Ensino</span></div>
+            <h3>
+              <span class="lang-pt">Nova disciplina optativa: Modelos de Linguagem</span>
+              <span class="lang-en">New elective: Language Models</span>
+            </h3>
+            <p class="lang-pt">Disciplina cobre fundamentos de LLMs, alinhamento, RAG e aplicações em ciência de dados.
+            </p>
+            <p class="lang-en">Course covers LLM fundamentals, alignment, RAG, and data science applications.</p>
+          </article>
+          <article id="n-20250814" class="news-item">
+            <div class="news-date">2025-08-14</div>
+            <h3>
+              <span class="lang-pt">Lançamento do repositório de benchmarks do grupo</span>
+              <span class="lang-en">Release of the group's benchmark repository</span>
+            </h3>
+            <p class="lang-pt">Disponibilizamos scripts e conjuntos de teste para avaliação de agentes e sistemas RAG.
+            </p>
+            <p class="lang-en">We released scripts and test sets to evaluate agents and RAG systems.</p>
+          </article>
+          <article id="n-20250630" class="news-item">
+            <div class="news-date">2025-06-30</div>
+            <h3>
+              <span class="lang-pt">Defesas de mestrado concluídas</span>
+              <span class="lang-en">Master's defenses completed</span>
+            </h3>
+            <p class="lang-pt">Duas dissertações foram defendidas com foco em PLN e aprendizado por reforço aplicado à
+              robótica.</p>
+            <p class="lang-en">Two theses were defended focusing on NLP and reinforcement learning applied to robotics.
+            </p>
+          </article>
+          <article id="n-20250511" class="news-item">
+            <div class="news-date">2025-05-11</div>
+            <h3>
+              <span class="lang-pt">Chamada para IC: bolsas e temas</span>
+              <span class="lang-en">Undergrad research call: scholarships and topics</span>
+            </h3>
+            <p class="lang-pt">Aberta a chamada para iniciação científica com temas em IA aplicada, dados e educação.
+            </p>
+            <p class="lang-en">Call open for undergrad research with topics in applied AI, data, and education.</p>
+          </article>
+          <article id="n-20250328" class="news-item">
+            <div class="news-date">2025-03-28</div>
+            <h3>
+              <span class="lang-pt">Palestra convidada sobre neuro-simbólico</span>
+              <span class="lang-en">Guest talk on neuro-symbolic AI</span>
+            </h3>
+            <p class="lang-pt">Recebemos um pesquisador convidado para discutir integração de redes neurais e lógica.
+            </p>
+            <p class="lang-en">We hosted a guest researcher to discuss integrating neural networks and logic.</p>
+          </article>
+          <article id="n-20250207" class="news-item">
+            <div class="news-date">2025-02-07</div>
+            <h3>
+              <span class="lang-pt">Atualização do site do grupo</span>
+              <span class="lang-en">Group website update</span>
+            </h3>
+            <p class="lang-pt">O site foi atualizado com páginas de projetos, publicações e notícias, mantendo navegação
+              consistente.</p>
+            <p class="lang-en">The website was updated with projects, publications, and news pages, maintaining
+              consistent navigation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <div class="footer-info">
+        <h4>Grupo de Inteligência Artificial - UFRGS</h4>
+        <p>Av. Bento Gonçalves, 9500<br>Porto Alegre, RS, Brasil</p>
+        <p>informat@inf.ufrgs.br</p>
+      </div>
+      <div class="footer-copy">
+        <p>&copy; <span id="year">2025</span> Instituto de Informática UFRGS.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="base.js"></script>
+</body>
+
+</html>

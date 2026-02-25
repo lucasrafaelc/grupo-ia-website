@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Anderson Rocha Tavares",
+    "website": "http://andertavares.net/",
+    "interests": "Machine Learning, Graph Neural Networks, Reinforcement Learning, Game AI"
+  },
+  {
+    "name": "André Grahl Pereira",
+    "website": "https://www.inf.ufrgs.br/~agpereira/",
+    "interests": "AI Planning, Heuristic Search, Deep Learning, LLMs"
+  },
+  {
+    "name": "Bruno Iochins Grisci",
+    "website": "https://brunogrisci.github.io/",
+    "interests": "Machine Learning, Bioinformatics, Evolutionary Computation"
+  },
+  {
+    "name": "Mariana Recamonde Mendoza",
+    "website": "https://www.inf.ufrgs.br/~mrmendoza/",
+    "interests": "Clinical ML, Multi-omics, Gene Regulatory Networks, Fair ML for Health"
+  },
+  {
+    "name": "Dennis Giovani Balreira",
+    "website": "https://www.inf.ufrgs.br/~dgbalreira/",
+    "interests": "NLP, Information Extraction, Large Language Models, Data Visualization"
+  },
+  {
+    "name": "Joel Luis Carbonera",
+    "website": "https://www.inf.ufrgs.br/site/docente/joel-luis-carbonera/",
+    "interests": "Machine Learning, Knowledge Representation"
+  },
+  {
+    "name": "Lucas Nunes Alegre",
+    "website": "https://www.inf.ufrgs.br/site/docente/lucas-nunes-alegre/",
+    "interests": "Multi-agent Systems, Planning, Reinforcement Learning"
+  },
+  {
+    "name": "Luciana Regina Bencke",
+    "website": "https://www.inf.ufrgs.br/site/docente/luciana-regina-bencke/",
+    "interests": "NLP, RAG, LLMs, LLMs Agents, Data Science"
+  },
+  {
+    "name": "Lucas Rafael Costella Pessutto",
+    "website": "https://www.inf.ufrgs.br/site/docente/lucas-rafael-costella-pessutto/",
+    "interests": "Artificial Intelligence"
+  },
+  {
+    "name": "Viviane Pereira Moreira",
+    "website": "https://www.vivianemoreira.org/",
+    "interests": "NLP, Information Retrieval, Data Mining, RAG"
+  }
+]

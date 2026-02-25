@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesquisa - Grupo de Inteligência Artificial - UFRGS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body data-area-id="planning-robotics">
+    <!-- LANGUAGE SWITCHER INPUT (HIDDEN) -->
+    <input type="checkbox" id="lang-switch">
+
+    <header>
+        <div class="container header-content">
+            <a href="index.html" class="logo">
+                <div class="logo-gia">G<div class="char-i">
+                        <div class="dot"></div>
+                        <div class="stem"></div>
+                    </div>A</div>
+                <div class="logo-sub">UFRGS</div>
+            </a>
+            <nav>
+                <ul>
+                    <li>
+                        <a href="index.html#about">
+                            <span class="lang-pt">Sobre</span>
+                            <span class="lang-en">About</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="index.html#research">
+                            <span class="lang-pt">Pesquisa</span>
+                            <span class="lang-en">Research</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="index.html#team">
+                            <span class="lang-pt">Equipe</span>
+                            <span class="lang-en">Team</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="projects.html">
+                            <span class="lang-pt">Projetos</span>
+                            <span class="lang-en">Projects</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="publications.html">
+                            <span class="lang-pt">Publicações</span>
+                            <span class="lang-en">Publications</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="news.html">
+                            <span class="lang-pt">Notícias</span>
+                            <span class="lang-en">News</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="teaching.html">
+                            <span class="lang-pt">Ensino</span>
+                            <span class="lang-en">Teaching</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="gallery.html">
+                            <span class="lang-pt">Galeria</span>
+                            <span class="lang-en">Gallery</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <label for="lang-switch" class="lang-toggle">
+                            <span class="pt-label">PT</span> | <span class="en-label">EN</span>
+                        </label>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="page-root">
+        <section class="page-hero">
+            <div class="container">
+                <img src="assets/header_robotics.png" alt="Robotics Banner" class="page-header-image">
+                <div class="lang-pt">
+                    <h1 id="title-pt">Linha de Pesquisa</h1>
+                    <p id="desc-pt"></p>
+                </div>
+                <div class="lang-en">
+                    <h1 id="title-en">Research Area</h1>
+                    <p id="desc-en"></p>
+                </div>
+                <div id="keywords" class="badges" aria-label="Keywords"></div>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <h2 class="lang-pt">Professores</h2>
+                <h2 class="lang-en">Faculty</h2>
+                <div id="professors-list"></div>
+            </div>
+        </section>
+
+        <section class="bg-light">
+            <div class="container">
+                <h2 class="lang-pt">Projetos em Destaque</h2>
+                <h2 class="lang-en">Featured Projects</h2>
+                <div id="featured-projects" class="projects-grid"></div>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <h2 class="lang-pt">Publicações Recentes</h2>
+                <h2 class="lang-en">Recent Publications</h2>
+                <div id="area-pubs" class="pub-list"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-info">
+                <h4>Grupo de Inteligência Artificial - UFRGS</h4>
+                <p>Av. Bento Gonçalves, 9500<br>Porto Alegre, RS, Brasil</p>
+                <p>informat@inf.ufrgs.br</p>
+            </div>
+            <div class="footer-copy">
+                <p>&copy; <span id="year">2025</span> Instituto de Informática UFRGS.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="base.js"></script>
+    <script src="projects.js"></script>
+    <script src="publications.js"></script>
+    <script src="research-line.js"></script>
+</body>
+
+</html>

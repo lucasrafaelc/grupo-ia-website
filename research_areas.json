@@ -1,0 +1,53 @@
+[
+  {
+    "id": "ml-kr",
+    "name_pt": "Aprendizado de Máquina e Representação de Conhecimento",
+    "name_en": "Machine Learning & Knowledge Representation",
+    "keywords": [
+      "Deep Learning",
+      "Neuro-symbolic AI",
+      "Bioinformatics"
+    ],
+    "description_pt": "Desenvolvimento de sistemas que aprendem com dados e raciocinam sobre conhecimento complexo. Foco em redes neurais, aprendizado por reforço e aplicações em big data.",
+    "description_en": "Development of systems that learn from data and reason about complex knowledge. Focus on neural networks, reinforcement learning, and big data applications.",
+    "professors": [
+      "Anderson Rocha Tavares",
+      "Bruno Iochins Grisci",
+      "Joel Luis Carbonera",
+      "Mariana Recamonde Mendoza"
+    ]
+  },
+  {
+    "id": "planning-robotics",
+    "name_pt": "Planejamento, Sistemas Multiagentes e Robótica",
+    "name_en": "Planning, Multi-agent Systems & Robotics",
+    "keywords": [
+      "Heuristic Search",
+      "Autonomous Robots",
+      "Game Theory"
+    ],
+    "description_pt": "Algoritmos para agentes autônomos tomarem decisões sequenciais e cooperarem em ambientes dinâmicos. Inclui robótica móvel e simulação.",
+    "description_en": "Algorithms for autonomous agents to make sequential decisions and cooperate in dynamic environments. Includes mobile robotics and simulation.",
+    "professors": [
+      "André Grahl Pereira",
+      "Lucas Nunes Alegre"
+    ]
+  },
+  {
+    "id": "nlp",
+    "name_pt": "Processamento de Linguagem Natural (PLN)",
+    "name_en": "Natural Language Processing (NLP)",
+    "keywords": [
+      "LLMs",
+      "Information Extraction",
+      "Chatbots"
+    ],
+    "description_pt": "Métodos computacionais para entender, gerar e interagir com a linguagem humana em larga escala. Pesquisa em modelos de linguagem e análise de sentimento.",
+    "description_en": "Computational methods to understand, generate, and interact with human language at scale. Research on language models and sentiment analysis.",
+    "professors": [
+      "Dennis Giovani Balreira",
+      "Luciana Regina Bencke",
+      "Viviane Pereira Moreira"
+    ]
+  }
+]
